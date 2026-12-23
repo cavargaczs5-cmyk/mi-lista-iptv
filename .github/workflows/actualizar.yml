@@ -1,0 +1,32 @@
+name: Actualizar Lista IPTV
+
+on:
+  schedule:
+    - cron: '0 */12 * * *' # Se actualiza solo cada 12 horas
+  workflow_dispatch:      # Permite ejecutarlo manualmente cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de unión y limpieza
+        run: python unir_listas.py
+
+      - name: Guardar lista actualizada
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add lista_unificada.m3u
+          git commit -m "Actualización automática de canales" || exit 0
+          git push
