@@ -2118,8 +2118,8 @@ https://live.amelbatv.co:81/womtvlive/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RuQDwTt.jpeg" group-title="Colombia", Canica TV SD [No 24.7](Cundinamarca)
 https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol HD [Opc.2]
-http://181.78.21.171:8000/play/a07x/index.m3u8
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol HD
+http://152.231.29.130:8000/play/a0em/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png" group-title="Colombia",Caracol HD2 (1080p)
 http://181.78.14.26:4000/play/a00d/index.m3u8
@@ -2127,7 +2127,7 @@ http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png" group-title="Colombia",Caracol Internacional (1080p)
 http://45.5.117.57:8200/play/a0e9/index.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2 HD [Opc.1]
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2 HD
 http://152.231.29.139:8000/play/a0jz/index.m3u8
 
 #EXTINF:-1 tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png" group-title="Colombia",Citytv Bogota (1080p)
@@ -2298,8 +2298,8 @@ https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Colombia", RCN Nuestra Tele HD (Colombia)
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD[Opc.2]
-http://152.231.29.139:8000/play/a0jw/index.m3u8
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD
+http://177.253.236.34:8000/play/a076/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kuqkTMC.png" group-title="Colombia", Red+ HD (Nacional)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
@@ -2568,8 +2568,8 @@ https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 #EXTINF:-1 tvg-id="GexTV.cr@HD" tvg-logo="https://gextv.com/LOGO-WHITE.png" group-title="Costa Rica",Gex TV (1080p)
 https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Costa Rica",Golden EDGE HD (Opc.2)
-http://38.224.48.4:8000/play/a0s3/index.m3u8
+#EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Costa Rica",Golden EDGE HD
+http://38.236.104.163:51002/play/a09n/index.m3u8
 
 #EXTINF:-1 tvg-id="GuatusoTV.cr@SD" tvg-logo="https://www.grupodgrajal.com/images/logoguatusochannel.png" group-title="Costa Rica",Guatuso TV (720p)
 https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8
@@ -2817,7 +2817,7 @@ http://200.76.0.25:8000/play/a02d/index.m3u8
 https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.sv" group-title="El Salvador" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",Cartoonito HD (Opc.2)
-http://190.61.101.11:7050/play/a08d/index.m3u8?hls
+http://38.211.119.31:50002/play/a0et/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinecanal.sv" group-title="El Salvador" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal HD [Opc.2]
 http://181.78.21.38:8000/play/a09o/index.m3u8
@@ -2953,7 +2953,7 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="TLC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="El Salvador",TLC HD [Opc.3]
-http://181.225.190.242:8000/play/a03e
+http://177.74.205.189:8000/play/a00a/index.m3u8
 
 #EXTINF:-1 tvg-id="TLNovelas.sv" tvg-logo="https://i.imgur.com/8AKW7Uu.png" group-title="El Salvador",tlnovelas HD [Opc.1]
 http://190.60.48.150:8000/play/tlnovelas/index.m3u8
@@ -5372,8 +5372,8 @@ https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8
 #EXTINF:-1 tvg-id="EspirituSantoYFuegoTV.gt@SD" tvg-logo="https://i.imgur.com/8mdSWO4.jpg" group-title="Guatemala",Espiritu Santo Y Fuego TV (480p)
 https://inliveserver.com:1936/8392/8392/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ESPN3.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Guatemala",ESPN 3 SD (Opc.2)
-http://190.60.60.114:8000/play/a03w/index.m3u8
+#EXTINF:-1 tvg-id="ESPN3.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Guatemala",ESPN 3 HD
+http://200.10.30.241:8000/play/a0b1/index.m3u8
 
 #EXTINF:-1 tvg-id="ExpresionTV.gt@SD" tvg-logo="https://i.imgur.com/lFek4Pj.png" group-title="Guatemala",Expresion TV (1080p)
 https://ssh101.bozztv.com/ssh101/expresiongrany/playlist.m3u8
@@ -6595,7 +6595,7 @@ https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8
 http://181.79.86.130:8000/play/a05d/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJr.pa" group-title="Panamá" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr HD (Opc.3)
-http://181.225.190.242:8000/play/a01f
+http://38.236.104.231:51002/play/a016/index.m3u8
 
 #EXTINF:-1 tvg-id="DreikoTV.pa@SD" tvg-logo="https://i.imgur.com/k8U0e0b.png" group-title="Panamá",Dreiko TV (720p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
@@ -7769,6 +7769,9 @@ https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
 
 #EXTINF:-1 tvg-id="CenovisionHD.do@HD" tvg-logo="https://imgur.com/ShPaOvn.jpg" group-title="República Dominicana",Cenovision HD (720p)
 https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChinolaTV.do@SD" tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="República Dominicana",Chinola TV (1080p) [Not 24/7]
+https://streamtv.wnetwork.app/chinolatv.m3u8
 
 #EXTINF:-1 tvg-id="CibaenaTV.do@SD" tvg-logo="https://i.imgur.com/iHjdckl.png" group-title="República Dominicana",Cibaena TV (720p)
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
@@ -9343,7 +9346,7 @@ http://45.166.93.156:9999/play/a00h/index.m3u8
 http://181.79.92.47:18000/play/a00g/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Cine / Películas Premium",Azteca Cinema HD
-http://181.225.190.242:8000/play/a006
+http://177.74.205.189:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",Bolliwood TV HD
 http://177.93.43.241:4567/play/bollywood
@@ -9851,8 +9854,8 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7LHJJ9X0/3.png" group-title="Entretenimiento / Cine / Series", XtremaTV
 https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.1]
-http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series HD [Opc.3]
+http://190.68.12.92:8000/play/a06h/index.m3u8
 
 #EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",ATRES Series HD
 http://181.224.255.210:8001/play/a0rm/index.m3u8?hls
@@ -9893,8 +9896,8 @@ https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX CR
 http://45.130.161.15:8000/play/a039/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX ESA HD (Opc.2)
-http://186.33.0.57:8000/play/a069/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX ESA HD
+http://201.207.54.159:8000/play/a0d3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX GUA
 http://190.97.183.101:8028/play/a0vw/index.m3u8
@@ -9973,9 +9976,6 @@ https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/def4d6a960fc00da49db5898c4a41e48.webp" group-title="Infantiles",Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="Infantiles", Chinola TV (Rep. Dominicana)
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
 
 #EXTINF:-1 tvg-id="Clan.TV" tvg-logo="https://graph.facebook.com/clantve/picture?width=200&height=200" group-title="Infantiles" tvg-name="Clan",Clan GEO
 https://ztnr.rtve.es/ztnr/5466990.m3u8
